@@ -1,0 +1,12 @@
+[package]
+name = "rpeg"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ csc411_image = "0.5.2"
+ csc411_arith = "0.1.0"
+ csc411_rpegio = "0.4.0"
+ array2 = { path = "../array2" }
+ bitpack = { path = "../bitpack" }
+io = "0.0.2"
